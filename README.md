@@ -10,7 +10,7 @@ Glycerol oxidation experiments report different subsets of products under differ
 2. **Hierarchical carbon allocation.** The allocation separates the share entering the target-product set from its distribution among individual products.
 3. **Joint state evolution.** Nonnegative, carbon-conserving evolution generates conversion, target C₃ carbon yield, selectivity and individual product yields. Only available experimental observations enter supervision.
 
-The dataset contains 506 records from 23 publications and 112 catalyst instances. The table summarizes test performance across the five random splits selected for reporting. Predictions from initializations 5 and 11 were averaged within each split before scoring.
+The dataset contains 506 records from 23 publications and 112 catalyst instances. The table summarizes test performance across the five random splits. Predictions from initializations 5 and 11 were averaged within each split before scoring.
 
 | Quantity | Test R², mean ± SD |
 |---|---|
